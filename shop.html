@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop — Stride</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="shop.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="nav-wrap">
+      <a href="home.html" class="logo">Stride<span>.</span></a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="home.html">Home</a>
+        <a href="shop.html" class="active">Shop</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <a href="contact.html" class="nav-cta">Contact us</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- PAGE HEADER -->
+  <section class="shop-header">
+    <div class="section-wrap">
+      <p class="kicker">The full catalogue</p>
+      <h1>Shop shoes & clothing</h1>
+      <p class="shop-sub">Filter by category to narrow things down, or browse everything below.</p>
+    </div>
+  </section>
+
+  <!-- FILTERS -->
+  <section class="section-wrap filter-bar">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="shoes">Shoes</button>
+    <button class="filter-btn" data-filter="tshirts">T-Shirts</button>
+    <button class="filter-btn" data-filter="jackets">Jackets</button>
+    <button class="filter-btn" data-filter="accessories">Accessories</button>
+  </section>
+
+  <!-- PRODUCT GRID -->
+  <section class="section-wrap product-grid" id="productGrid">
+
+    <article class="product-card" data-category="shoes">
+      <div class="product-visual visual-shoes-1">
+        <img src="images/shoe1.jpg" alt="Ridgeline Runner">
+        <span class="tag">New</span>
+      </div>
+      <div class="product-info">
+        <span class="product-category">Shoes</span>
+        <h3>Ridgeline Runner</h3>
+        <p class="price">KSh 6,500</p>
+        <button class="btn btn-primary btn-block add-cart">Add to cart</button>
+      </div>
+    </article>
+
+    <article class="product-card" data-category="shoes">
+      <div class="product-visual visual-shoes-2">
+        <img src="images/shoe2.jpg" alt="Court Classic Low">
+      </div>
+      <div class="product-info">
+        <span class="product-category">Shoes</span>
+        <h3>Court Classic Low</h3>
+        <p class="price">KSh 5,200</p>
+        <button class="btn btn-primary btn-block add-cart">Add to cart</button>
+      </div>
+    </article>
+
+    <article class="product-card" data-category="shoes">
+      <div class="product-visual visual-shoes-3">
+        <img src="images/shoe3.jpg" alt="Trail Grip Boot">
+      </div>
+      <div class="product-info">
+        <span class="product-category">Shoes</span>
+        <h3>Trail Grip Boot</h3>
+        <p class="price">KSh 7,900</p>
+        <button class="btn btn-primary btn-block add-cart">Add to cart</button>
+      </div>
+    </article>
+
+    <article class="product-card" data-category="tshirts">
+      <div class="product-visual visual-tee-1">
+        <img src="images/tshirt1.jpg" alt="Everyday Crew Tee">
+        <span class="tag">Best seller</span>
+      </div>
+      <div class="product-info">
+        <span class="product-category">T-Shirts</span>
+        <h3>Everyday Crew Tee</h3>
+        <p class="price">KSh 1,400</p>
+        <button class="btn btn-primary btn-block add-cart">Add to cart</button>
+      </div>
+    </article>
+
+    <article class="product-card" data-category="tshirts">
+      <div class="product-visual visual-tee-2">
+        <img src="images/tshirt2.jpg" alt="Heavyweight Pocket Tee">
+      </div>
+      <div class="product-info">
+        <span class="product-category">T-Shirts</span>
+        <h3>Heavyweight Pocket Tee</h3>
+        <p class="price">KSh 1,800</p>
+        <button class="btn btn-primary btn-block add-cart">Add to cart</button>
+      </div>
+    </article>
+
+    <article class="product-card" data-category="jackets">
+      <div class="product-visual visual-jacket-1">
+        <img src="images/jacket1.jpg" alt="Windproof Trainer Jacket">
+      </div>
+      <div class="product-info">
+        <span class="product-category">Jackets</span>
+        <h3>Windproof Trainer Jacket</h3>
+        <p class="price">KSh 4,600</p>
+        <button class="btn btn-primary btn-block add-cart">Add to cart</button>
+      </div>
+    </article>
+
+    <article class="product-card" data-category="jackets">
+      <div class="product-visual visual-jacket-2">
+        <img src="images/jacket2.jpg" alt="Shearline Bomber">
+      </div>
+      <div class="product-info">
+        <span class="product-category">Jackets</span>
+        <h3>Shearline Bomber</h3>
+        <p class="price">KSh 5,900</p>
+        <button class="btn btn-primary btn-block add-cart">Add to cart</button>
+      </div>
+    </article>
+
+    <article class="product-card" data-category="accessories">
+      <div class="product-visual visual-acc-1">
+        <img src="images/accessory1.jpg" alt="Low-Profile Cap">
+      </div>
+      <div class="product-info">
+        <span class="product-category">Accessories</span>
+        <h3>Low-Profile Cap</h3>
+        <p class="price">KSh 900</p>
+        <button class="btn btn-primary btn-block add-cart">Add to cart</button>
+      </div>
+    </article>
+
+    <article class="product-card" data-category="accessories">
+      <div class="product-visual visual-acc-2">
+        <img src="images/accessory2.jpg" alt="Crew Sock 3-Pack">
+      </div>
+      <div class="product-info">
+        <span class="product-category">Accessories</span>
+        <h3>Crew Sock 3-Pack</h3>
+        <p class="price">KSh 700</p>
+        <button class="btn btn-primary btn-block add-cart">Add to cart</button>
+      </div>
+    </article>
+
+  </section>
+
+  <p class="empty-state" id="emptyState">No products in this category yet.</p>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="section-wrap footer-wrap">
+      <div>
+        <a href="home.html" class="logo footer-logo">Stride<span>.</span></a>
+        <p>Shoes and clothing for people who are always moving.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Site</h4>
+        <a href="home.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-links">
+        <h4>Contact</h4>
+        <a href="tel:+254700000000">+254 700 000 000</a>
+        <a href="mailto:hello@stride.co.ke">hello@stride.co.ke</a>
+        <span>Nairobi, Kenya</span>
+      </div>
+    </div>
+    <p class="footer-bottom">&copy; 2026 Stride. All rights reserved.</p>
+  </footer>
+
+  <div class="toast" id="cartToast">Added to cart</div>
+
+  <script src="script.js"></script>
+</body>
+</html>

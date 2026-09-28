@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Stride</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="nav-wrap">
+      <a href="home.html" class="logo">Stride<span>.</span></a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="home.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+
+      <a href="shop.html" class="nav-cta">Shop now</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- PAGE HEADER -->
+  <section class="contact-header">
+    <div class="section-wrap">
+      <p class="kicker">We're around</p>
+      <h1>Get in touch</h1>
+      <p class="contact-sub">Questions about an order, sizing, or stock? Send a message and we'll reply within a business day.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT CONTENT -->
+  <section class="section-wrap contact-grid">
+
+    <form class="contact-form" id="contactForm" novalidate>
+      <h2>Send a message</h2>
+
+      <div class="field">
+        <label for="name">Full name</label>
+        <input type="text" id="name" name="name" placeholder="Jane Wanjiru">
+        <span class="error" id="nameError"></span>
+      </div>
+
+      <div class="field">
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com">
+        <span class="error" id="emailError"></span>
+      </div>
+
+      <div class="field">
+        <label for="subject">Subject</label>
+        <select id="subject" name="subject">
+          <option value="">Choose a topic</option>
+          <option value="order">Order status</option>
+          <option value="sizing">Sizing help</option>
+          <option value="returns">Returns & exchanges</option>
+          <option value="other">Something else</option>
+        </select>
+        <span class="error" id="subjectError"></span>
+      </div>
+
+      <div class="field">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Tell us what you need..."></textarea>
+        <span class="error" id="messageError"></span>
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-block">Send message</button>
+
+      <p class="form-success" id="formSuccess">Thanks — your message has been sent. We'll get back to you shortly.</p>
+    </form>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="section-wrap footer-wrap">
+      <div>
+        <a href="home.html" class="logo footer-logo">Stride<span>.</span></a>
+        <p>Shoes and clothing for people who are always moving.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Site</h4>
+        <a href="home.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-links">
+        <h4>Contact</h4>
+        <a href="tel:+254700000000">+254 700 000 000</a>
+        <a href="mailto:hello@stride.co.ke">hello@stride.co.ke</a>
+        <span>Nairobi, Kenya</span>
+      </div>
+    </div>
+    <p class="footer-bottom">&copy; 2026 Stride. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
